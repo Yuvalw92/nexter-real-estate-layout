@@ -1,0 +1,18 @@
+{
+  "liveSassCompile.settings.formats": [
+    {
+      "format": "expanded",
+
+      "extensionName": ".css",
+
+      "savePath": "/sass"
+    },
+    {
+      "extensionName": ".min.css",
+      "format": "compressed",
+      "savePath": "/dist"
+    }
+  ],
+
+  "liveSassCompile.settings.autoprefix": ["> 1%", "last 10 versions"]
+}
